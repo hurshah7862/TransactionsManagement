@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Repos\\Personal\\TransactionsManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1FACA4C7-CF1A-4035-8F59-0441CB487454}|TransactionsManagement\\TransactionsManagement.csproj|c:\\repos\\personal\\transactionsmanagement\\transactionsmanagement\\models\\transactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FACA4C7-CF1A-4035-8F59-0441CB487454}|TransactionsManagement\\TransactionsManagement.csproj|solutionrelative:transactionsmanagement\\models\\transactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FACA4C7-CF1A-4035-8F59-0441CB487454}|TransactionsManagement\\TransactionsManagement.csproj|c:\\repos\\personal\\transactionsmanagement\\transactionsmanagement\\services\\seedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FACA4C7-CF1A-4035-8F59-0441CB487454}|TransactionsManagement\\TransactionsManagement.csproj|solutionrelative:transactionsmanagement\\services\\seedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FACA4C7-CF1A-4035-8F59-0441CB487454}|TransactionsManagement\\TransactionsManagement.csproj|c:\\repos\\personal\\transactionsmanagement\\transactionsmanagement\\transactions.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1FACA4C7-CF1A-4035-8F59-0441CB487454}|TransactionsManagement\\TransactionsManagement.csproj|solutionrelative:transactionsmanagement\\transactions.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FACA4C7-CF1A-4035-8F59-0441CB487454}|TransactionsManagement\\TransactionsManagement.csproj|c:\\repos\\personal\\transactionsmanagement\\transactionsmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FACA4C7-CF1A-4035-8F59-0441CB487454}|TransactionsManagement\\TransactionsManagement.csproj|solutionrelative:transactionsmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FACA4C7-CF1A-4035-8F59-0441CB487454}|TransactionsManagement\\TransactionsManagement.csproj|c:\\repos\\personal\\transactionsmanagement\\transactionsmanagement\\controllers\\transactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FACA4C7-CF1A-4035-8F59-0441CB487454}|TransactionsManagement\\TransactionsManagement.csproj|solutionrelative:transactionsmanagement\\controllers\\transactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FACA4C7-CF1A-4035-8F59-0441CB487454}|TransactionsManagement\\TransactionsManagement.csproj|c:\\repos\\personal\\transactionsmanagement\\transactionsmanagement\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FACA4C7-CF1A-4035-8F59-0441CB487454}|TransactionsManagement\\TransactionsManagement.csproj|solutionrelative:transactionsmanagement\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "transactions.json",
+              "DocumentMoniker": "C:\\Repos\\Personal\\TransactionsManagement\\TransactionsManagement\\transactions.json",
+              "RelativeDocumentMoniker": "TransactionsManagement\\transactions.json",
+              "ToolTip": "C:\\Repos\\Personal\\TransactionsManagement\\TransactionsManagement\\transactions.json",
+              "RelativeToolTip": "TransactionsManagement\\transactions.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-31T20:21:10.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Repos\\Personal\\TransactionsManagement\\TransactionsManagement\\Program.cs",
+              "RelativeDocumentMoniker": "TransactionsManagement\\Program.cs",
+              "ToolTip": "C:\\Repos\\Personal\\TransactionsManagement\\TransactionsManagement\\Program.cs",
+              "RelativeToolTip": "TransactionsManagement\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T20:00:51.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "C:\\Repos\\Personal\\TransactionsManagement\\TransactionsManagement\\Data\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "TransactionsManagement\\Data\\AppDBContext.cs",
+              "ToolTip": "C:\\Repos\\Personal\\TransactionsManagement\\TransactionsManagement\\Data\\AppDBContext.cs",
+              "RelativeToolTip": "TransactionsManagement\\Data\\AppDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T20:00:25.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Transactions.cs",
+              "DocumentMoniker": "C:\\Repos\\Personal\\TransactionsManagement\\TransactionsManagement\\Models\\Transactions.cs",
+              "RelativeDocumentMoniker": "TransactionsManagement\\Models\\Transactions.cs",
+              "ToolTip": "C:\\Repos\\Personal\\TransactionsManagement\\TransactionsManagement\\Models\\Transactions.cs",
+              "RelativeToolTip": "TransactionsManagement\\Models\\Transactions.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAAB8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T19:58:58.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SeedService.cs",
+              "DocumentMoniker": "C:\\Repos\\Personal\\TransactionsManagement\\TransactionsManagement\\Services\\SeedService.cs",
+              "RelativeDocumentMoniker": "TransactionsManagement\\Services\\SeedService.cs",
+              "ToolTip": "C:\\Repos\\Personal\\TransactionsManagement\\TransactionsManagement\\Services\\SeedService.cs",
+              "RelativeToolTip": "TransactionsManagement\\Services\\SeedService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T19:57:39.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TransactionsController.cs",
+              "DocumentMoniker": "C:\\Repos\\Personal\\TransactionsManagement\\TransactionsManagement\\Controllers\\TransactionsController.cs",
+              "RelativeDocumentMoniker": "TransactionsManagement\\Controllers\\TransactionsController.cs",
+              "ToolTip": "C:\\Repos\\Personal\\TransactionsManagement\\TransactionsManagement\\Controllers\\TransactionsController.cs",
+              "RelativeToolTip": "TransactionsManagement\\Controllers\\TransactionsController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAWwBoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T19:55:13.893Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
